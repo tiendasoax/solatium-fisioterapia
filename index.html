@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solatium | Centro de Terapia Física y Rehabilitación en Oaxaca</title>
+  <meta name="description" content="Clínica de fisioterapia, terapia física y rehabilitación en San Felipe / Olímpica, Oaxaca de Juárez. Atención personalizada, rehabilitación ortopédica, deportiva, terapia manual y electroterapia.">
+  <meta property="og:title" content="Solatium Centro De Terapia Física y Rehabilitación">
+  <meta property="og:description" content="Recupera tu movimiento y vive sin dolor. Valoración personalizada en Av. México 68 #401, San Felipe, Oaxaca de Juárez.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://tiendasoax.github.io/solatium-fisioterapia/">
+  <meta property="og:image" content="https://tiendasoax.github.io/solatium-fisioterapia/img/hero-fisioterapia.jpg">
+  <meta name="theme-color" content="#173B34">
+
+  <link rel="icon" type="image/png" href="./img/logo-solatium-dark.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Navbar flotante tipo píldora -->
+  <header class="site-header" id="site-header">
+    <div class="nav-pill">
+      <a href="#inicio" class="brand" aria-label="Solatium Centro de Terapia Física y Rehabilitación - Ir al inicio">
+        <img src="./img/logo-solatium-dark.png" alt="Solatium Centro de Terapia Física y Rehabilitación" width="212" height="103">
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link is-active">Inicio</a>
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#enfoque" class="nav-link">Enfoque</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary btn-nav">
+          Agendar valoración
+        </a>
+
+        <button type="button"
+                id="nav-toggle"
+                class="nav-toggle"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                aria-label="Abrir menú de navegación">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <nav aria-label="Navegación móvil">
+        <a href="#inicio" class="mobile-link">Inicio</a>
+        <a href="#especialidades" class="mobile-link">Especialidades</a>
+        <a href="#enfoque" class="mobile-link">Enfoque</a>
+        <a href="#ubicacion" class="mobile-link">Ubicación</a>
+        <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary mobile-cta">
+          Agendar valoración
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero en formato Bento Grid asimétrico (3 módulos) -->
+    <section id="inicio" class="hero-section">
+      <div class="container">
+        <div class="hero-bento">
+          <!-- Módulo principal izquierdo (~60%, verde bosque) -->
+          <div class="bento-card bento-hero-main reveal">
+            <div class="hero-main-top">
+              <span class="badge badge-dark-surface">Fisioterapia en San Felipe, Oaxaca</span>
+
+              <h1 class="hero-title">Recupera tu movimiento y vive sin dolor</h1>
+
+              <p class="hero-subtitle">
+                Atención fisioterapéutica personalizada en Oaxaca de Juárez. Valoramos el origen de tu molestia y diseñamos un plan de rehabilitación basado en evidencia para que vuelvas a moverte con confianza.
+              </p>
+
+              <div class="hero-actions">
+                <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-primary">
+                  <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                  </svg>
+                  <span>Agendar por WhatsApp</span>
+                </a>
+
+                <a href="#especialidades" class="btn btn-outline-light">Ver tratamientos</a>
+              </div>
+            </div>
+
+            <div class="hero-highlights" aria-label="Características del servicio">
+              <div class="hero-highlight-item">
+                <span class="highlight-dot" aria-hidden="true"></span>
+                <span>Sesiones personalizadas 1 a 1</span>
+              </div>
+              <div class="hero-highlight-item">
+                <span class="highlight-dot" aria-hidden="true"></span>
+                <span>San Felipe / Olímpica</span>
+              </div>
+              <div class="hero-highlight-item">
+                <span class="highlight-dot" aria-hidden="true"></span>
+                <span>Valoración clínica integral</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Módulo superior derecho (40%, fotografía real) -->
+          <div class="bento-card bento-hero-photo reveal">
+            <img src="./img/hero-fisioterapia.jpg"
+                 alt="Sesión de fisioterapia y terapia manual personalizada en Oaxaca"
+                 loading="eager"
+                 width="1400"
+                 height="933">
+            <span class="photo-caption-pill">Atención personalizada</span>
+          </div>
+
+          <!-- Módulo inferior derecho (40%, verde menta) -->
+          <div class="bento-card bento-hero-info reveal">
+            <div class="rating-row">
+              <div class="rating-score">
+                <span class="rating-number">4.5</span>
+                <div class="rating-stars" aria-label="Calificación 4.5 de 5 estrellas">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.1l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.2z"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.1l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.2z"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.1l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.2z"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.1l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.2z"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="halfStar">
+                        <stop offset="50%" stop-color="#C86D51"/>
+                        <stop offset="50%" stop-color="#C4D4CC"/>
+                      </linearGradient>
+                    </defs>
+                    <path fill="url(#halfStar)" d="M12 2.2l2.92 5.92 6.53.95-4.73 4.6 1.12 6.5L12 17.1l-5.84 3.07 1.12-6.5-4.73-4.6 6.53-.95L12 2.2z"/>
+                  </svg>
+                </div>
+              </div>
+              <p class="rating-meta">en Google <strong>(+60 reseñas)</strong></p>
+            </div>
+
+            <div class="info-divider" role="presentation"></div>
+
+            <div class="today-schedule">
+              <div class="schedule-header">
+                <span class="schedule-label">Horario de hoy</span>
+                <span id="today-schedule-status" class="status-pill status-neutral">Abierto L–S</span>
+              </div>
+              <p id="today-schedule-hours" class="schedule-hours">Lun–Vie: 9:00 AM – 8:00 PM · Sáb: 9:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Especialidades en Bento Grid asimétrico -->
+    <section id="especialidades" class="specialties-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-mint">Tratamientos y especialidades</span>
+          <h2 class="section-title">Soluciones clínicas para cada etapa de tu recuperación</h2>
+          <p class="section-subtitle">
+            Cada lesión y cada cuerpo responden distinto. Combinamos terapia manual, agentes físicos y ejercicio terapéutico según tus objetivos.
+          </p>
+        </div>
+
+        <div class="specialties-bento">
+          <!-- 1. Destacada (span 7, verde bosque) -->
+          <article class="bento-card specialty-card specialty-span-7 specialty-forest reveal">
+            <div class="specialty-top">
+              <div class="icon-chip icon-chip-forest" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 3v6l-3 4v4a4 4 0 0 0 8 0v-4l-3-4V3"/>
+                  <path d="M15 7h4"/>
+                  <path d="M17 5v4"/>
+                </svg>
+              </div>
+              <span class="badge badge-terracotta-soft">Más solicitada</span>
+            </div>
+            <div class="specialty-body">
+              <h3>Rehabilitación Ortopédica y Postoperatoria</h3>
+              <p>Recupera rango articular, fuerza y estabilidad tras fracturas, esguinces, cirugías de rodilla, hombro o columna con protocolos progresivos y seguros.</p>
+            </div>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20Rehabilitaci%C3%B3n%20Ortop%C3%A9dica%20y%20Postoperatoria%20en%20Solatium"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link card-link-light">
+              Consultar por WhatsApp <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 2. Blanco (span 5) -->
+          <article class="bento-card specialty-card specialty-span-5 specialty-white reveal">
+            <div class="specialty-top">
+              <div class="icon-chip icon-chip-mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="specialty-body">
+              <h3>Fisioterapia Deportiva y Lesiones Musculares</h3>
+              <p>Atención a desgarros, tendinopatías, sobrecargas y descarga muscular para regresar a tu entrenamiento con seguridad.</p>
+            </div>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20Fisioterapia%20Deportiva%20y%20Lesiones%20Musculares%20en%20Solatium"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+              Consultar por WhatsApp <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 3. Blanco (span 5) -->
+          <article class="bento-card specialty-card specialty-span-5 specialty-white reveal">
+            <div class="specialty-top">
+              <div class="icon-chip icon-chip-mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18"/>
+                  <path d="M8 7c2.5-1.2 5.5-1.2 8 0"/>
+                  <path d="M7 12c3-1.3 7-1.3 10 0"/>
+                  <path d="M8 17c2.5-1.2 5.5-1.2 8 0"/>
+                </svg>
+              </div>
+            </div>
+            <div class="specialty-body">
+              <h3>Terapia Manual y Manejo del Dolor de Espalda/Cuello</h3>
+              <p>Liberación miofascial y movilizaciones articulares para aliviar lumbalgia, cervicalgia, contracturas y tensión acumulada.</p>
+            </div>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20Terapia%20Manual%20y%20Dolor%20de%20Espalda%20o%20Cuello%20en%20Solatium"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+              Consultar por WhatsApp <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 4. Destacada (span 7, terracota suave) -->
+          <article class="bento-card specialty-card specialty-span-7 specialty-terracotta reveal">
+            <div class="specialty-top">
+              <div class="icon-chip icon-chip-terracotta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12h3l2.5-5 4 10 3-6.5L16.5 14l2-2H22"/>
+                </svg>
+              </div>
+              <span class="badge badge-white-terracotta">Tecnología clínica</span>
+            </div>
+            <div class="specialty-body">
+              <h3>Electroterapia y Ultrasonido Terapéutico</h3>
+              <p>Agentes físicos de precisión para modular el dolor agudo o crónico, disminuir la inflamación y estimular la reparación del tejido desde las primeras sesiones.</p>
+            </div>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20Electroterapia%20y%20Ultrasonido%20Terap%C3%A9utico%20en%20Solatium"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link card-link-terracotta">
+              Consultar por WhatsApp <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 5. Blanco (span 6) -->
+          <article class="bento-card specialty-card specialty-span-6 specialty-white reveal">
+            <div class="specialty-top">
+              <div class="icon-chip icon-chip-mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="specialty-body">
+              <h3>Rehabilitación Neurológica y Geriátrica</h3>
+              <p>Acompañamiento cercano para mejorar el equilibrio, la marcha, la coordinación y la independencia funcional en cada etapa de la vida.</p>
+            </div>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20Rehabilitaci%C3%B3n%20Neurol%C3%B3gica%20y%20Geri%C3%A1trica%20en%20Solatium"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+              Consultar por WhatsApp <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 6. Verde menta suave (span 6) -->
+          <article class="bento-card specialty-card specialty-span-6 specialty-mint reveal">
+            <div class="specialty-top">
+              <div class="icon-chip icon-chip-white" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+            </div>
+            <div class="specialty-body">
+              <h3>Prevención de Lesiones y Readaptación Funcional</h3>
+              <p>Fortalecimiento inteligente, reeducación postural y movilidad dirigida para evitar recaídas y rendir mejor en tu vida diaria o deporte.</p>
+            </div>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20Prevenci%C3%B3n%20de%20Lesiones%20y%20Readaptaci%C3%B3n%20Funcional%20en%20Solatium"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="card-link">
+              Consultar por WhatsApp <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Nuestro Enfoque (3 pasos horizontales sobre verde bosque profundo) -->
+    <section id="enfoque" class="approach-section">
+      <div class="container">
+        <div class="approach-shell reveal">
+          <div class="approach-header">
+            <span class="badge badge-dark-surface">Nuestro Enfoque</span>
+            <h2 class="section-title section-title-light">Un proceso claro, humano y enfocado en resultados</h2>
+            <p class="section-subtitle section-subtitle-light">
+              Te acompañamos desde el diagnóstico funcional hasta que retomas tus actividades diarias sin molestias.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">01</span>
+                <span class="step-arrow" aria-hidden="true">→</span>
+              </div>
+              <h3>Valoración personalizada</h3>
+              <p>Exploración física completa, historia clínica y evaluación biomecánica para identificar la causa real de tu dolor.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">02</span>
+                <span class="step-arrow" aria-hidden="true">→</span>
+              </div>
+              <h3>Plan de terapia a tu medida</h3>
+              <p>Sesiones estructuradas con terapia manual, agentes físicos y ejercicio terapéutico adaptado a tu ritmo y objetivos.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-top">
+                <span class="step-number">03</span>
+              </div>
+              <h3>Seguimiento y alta funcional</h3>
+              <p>Medimos tu evolución sesión tras sesión y te damos pautas prácticas para consolidar tu recuperación y prevenir recaídas.</p>
+            </article>
+          </div>
+
+          <div class="approach-cta">
+            <p>¿Tienes una molestia persistente o recién saliste de una lesión?</p>
+            <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+              Agenda tu valoración inicial
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Ubicación y Contacto (Bento de 2 columnas) -->
+    <section id="ubicacion" class="location-section">
+      <div class="container">
+        <div class="location-bento">
+          <div class="bento-card location-card reveal">
+            <div class="location-header">
+              <span class="badge badge-mint">Ubicación y Contacto</span>
+              <h2 class="section-title">Encuéntranos en San Felipe, Oaxaca</h2>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Dirección</span>
+                  <p class="contact-value">Av. México 68 #401, San Felipe / Olímpica, C.P. 68020, Oaxaca de Juárez, Oaxaca, México</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                </div>
+                <div class="contact-hours-wrap">
+                  <span class="contact-label">Horarios de atención</span>
+                  <ul class="hours-list">
+                    <li data-day-group="weekday">
+                      <span>Lunes a Viernes</span>
+                      <strong>9:00 AM – 8:00 PM</strong>
+                    </li>
+                    <li data-day-group="saturday">
+                      <span>Sábados</span>
+                      <strong>9:00 AM – 3:00 PM</strong>
+                    </li>
+                    <li data-day-group="sunday">
+                      <span>Domingos</span>
+                      <strong>Cerrado</strong>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Teléfono / WhatsApp</span>
+                  <a href="tel:+529512003155" class="contact-phone">951 200 3155</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-primary">
+                <svg class="icon-wa" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+                <span>Enviar WhatsApp</span>
+              </a>
+
+              <a href="https://www.facebook.com/solatium.centrodeterapiafisica/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="btn btn-secondary-mint">
+                <svg class="icon-fb" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12c-.3-.04-1.3-.12-2.47-.12-2.44 0-4.12 1.49-4.12 4.23v2.37H7.44v3.2h2.76V22h3.3z"/>
+                </svg>
+                <span>Facebook oficial</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="bento-card map-card reveal">
+            <iframe
+              title="Mapa de ubicación de Solatium Centro de Terapia Física y Rehabilitación en Oaxaca"
+              src="https://maps.google.com/maps?q=Av.%20M%C3%A9xico%2068%20401%2C%20San%20Felipe%2C%2068020%20Oaxaca%20de%20Ju%C3%A1rez%2C%20Oax.&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="./img/logo-solatium-light.png" alt="Solatium Centro de Terapia Física y Rehabilitación" width="220" height="107">
+          <p>Clínica de fisioterapia, terapia física y rehabilitación comprometida con tu bienestar y movimiento en Oaxaca de Juárez.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#enfoque">Nuestro Enfoque</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+529512003155">Tel. 951 200 3155</a></li>
+            <li>
+              <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica" target="_blank" rel="noopener noreferrer">
+                WhatsApp directo
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/solatium.centrodeterapiafisica/" target="_blank" rel="noopener noreferrer">
+                @solatium.centrodeterapiafisica
+              </a>
+            </li>
+            <li class="footer-address">Av. México 68 #401, San Felipe / Olímpica, Oaxaca</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Solatium Centro De Terapia Física y Rehabilitación. Todos los derechos reservados.</p>
+        <p>Oaxaca de Juárez, Oaxaca, México</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante discreto de WhatsApp -->
+  <a href="https://wa.me/529512003155?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20valoraci%C3%B3n%20en%20Solatium%20Centro%20de%20Terapia%20F%C3%ADsica"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="whatsapp-float"
+     aria-label="Escribir por WhatsApp a Solatium Centro de Terapia Física">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.87 9.87 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+    </svg>
+    <span class="whatsapp-float-label">WhatsApp</span>
+  </a>
+</body>
+</html>

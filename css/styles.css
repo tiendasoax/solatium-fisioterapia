@@ -1,0 +1,1337 @@
+/* ==========================================================================
+   Solatium Centro De Terapia Física y Rehabilitación — Wellness Bento Grid
+   ========================================================================== */
+
+:root {
+  --bg-page: #F2F6F4;
+  --forest: #173B34;
+  --forest-soft: #1F4A41;
+  --forest-border: rgba(255, 255, 255, 0.14);
+  --mint: #E3EDE8;
+  --terracotta: #C86D51;
+  --terracotta-hover: #B05A3F;
+  --terracotta-soft: #F4E6DF;
+  --white: #FFFFFF;
+  --text-primary: #102420;
+  --text-muted: #4A5F5A;
+  --shadow-soft: 0 12px 32px rgba(23, 59, 52, 0.07);
+  --shadow-pill: 0 10px 30px rgba(23, 59, 52, 0.08);
+  --shadow-pill-scrolled: 0 14px 36px rgba(23, 59, 52, 0.13);
+  --radius-card: 24px;
+  --radius-shell: 28px;
+  --radius-pill: 999px;
+  --max-width: 1120px;
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Base & Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+
+p {
+  margin: 0;
+}
+
+section {
+  scroll-margin-top: 104px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--terracotta);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 200;
+  padding: 12px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--forest);
+  color: var(--white);
+  font-weight: 600;
+  transition: top var(--transition);
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--max-width) + 32px);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Buttons & Badges */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background-color: var(--terracotta);
+  color: var(--white);
+  box-shadow: 0 8px 20px rgba(200, 109, 81, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: var(--terracotta-hover);
+  box-shadow: 0 10px 24px rgba(176, 90, 63, 0.32);
+}
+
+.btn-outline-light {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.34);
+  color: var(--white);
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.56);
+}
+
+.btn-secondary-mint {
+  background-color: var(--mint);
+  color: var(--forest);
+}
+
+.btn-secondary-mint:hover {
+  background-color: #D6E4DD;
+}
+
+.icon-wa,
+.icon-fb {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.badge-dark-surface {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #EBF2EE;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.badge-mint {
+  background-color: var(--mint);
+  color: var(--forest);
+}
+
+.badge-terracotta-soft {
+  background-color: rgba(200, 109, 81, 0.24);
+  color: #FCEBE5;
+  border: 1px solid rgba(200, 109, 81, 0.38);
+}
+
+.badge-white-terracotta {
+  background-color: rgba(255, 255, 255, 0.78);
+  color: #9A4A32;
+  border: 1px solid rgba(200, 109, 81, 0.24);
+}
+
+/* Shared Bento Card Surface */
+.bento-card {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   Floating Pill Navbar
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 16px 16px 0;
+  pointer-events: none;
+}
+
+.nav-pill {
+  pointer-events: auto;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  min-height: 68px;
+  padding: 8px 10px 8px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(23, 59, 52, 0.06);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-pill);
+  transition: box-shadow var(--transition), background-color var(--transition);
+}
+
+.site-header.is-scrolled .nav-pill {
+  background-color: rgba(255, 255, 255, 0.99);
+  box-shadow: var(--shadow-pill-scrolled);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+}
+
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.93rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color var(--transition), background-color var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: var(--forest);
+  background-color: var(--bg-page);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-nav {
+  display: none;
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: 0.9rem;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-page);
+  color: var(--forest);
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.nav-toggle:hover {
+  background-color: var(--mint);
+}
+
+.nav-toggle-bar {
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: currentColor;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-menu {
+  pointer-events: auto;
+  width: 100%;
+  max-width: var(--max-width);
+  max-height: calc(100vh - 104px);
+  max-height: calc(100dvh - 104px);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  margin: 10px auto 0;
+  padding: 12px;
+  background-color: var(--white);
+  border: 1px solid rgba(23, 59, 52, 0.08);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-pill-scrolled);
+}
+
+.mobile-menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobile-link {
+  padding: 12px 16px;
+  border-radius: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: background-color var(--transition);
+}
+
+.mobile-link:hover {
+  background-color: var(--bg-page);
+}
+
+.mobile-cta {
+  margin-top: 8px;
+  width: 100%;
+}
+
+/* ==========================================================================
+   Hero Bento Grid (3 módulos asimétricos)
+   ========================================================================== */
+.hero-section {
+  padding: 24px 0 36px;
+}
+
+.hero-bento {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.bento-hero-main {
+  background-color: var(--forest);
+  color: var(--white);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-main-top {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5.2vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: var(--white);
+}
+
+.hero-subtitle {
+  max-width: 52ch;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.hero-actions .btn {
+  width: 100%;
+}
+
+.hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--forest-border);
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.hero-highlight-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.highlight-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--terracotta);
+  flex-shrink: 0;
+}
+
+.bento-hero-photo {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  min-height: 260px;
+  aspect-ratio: 4 / 3;
+  background-color: var(--mint);
+  box-shadow: var(--shadow-soft);
+}
+
+.bento-hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bento-hero-photo:hover img {
+  transform: scale(1.03);
+}
+
+.photo-caption-pill {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(23, 59, 52, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: var(--white);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.bento-hero-info {
+  background-color: var(--mint);
+  color: var(--text-primary);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.rating-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rating-score {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rating-number {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--forest);
+}
+
+.rating-stars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.rating-stars svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--terracotta);
+}
+
+.rating-meta {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.rating-meta strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.info-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(23, 59, 52, 0.12);
+}
+
+.today-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.schedule-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.schedule-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.status-pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.status-open {
+  background-color: rgba(23, 59, 52, 0.12);
+  color: var(--forest);
+}
+
+.status-closed {
+  background-color: rgba(200, 109, 81, 0.16);
+  color: #9A4A32;
+}
+
+.status-neutral {
+  background-color: rgba(255, 255, 255, 0.7);
+  color: var(--forest);
+}
+
+.schedule-hours {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--forest);
+}
+
+/* ==========================================================================
+   Section Headings
+   ========================================================================== */
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 640px;
+  margin-bottom: 28px;
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  color: var(--text-primary);
+}
+
+.section-title-light {
+  color: var(--white);
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.section-subtitle-light {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ==========================================================================
+   Especialidades Bento Grid
+   ========================================================================== */
+.specialties-section {
+  padding: 40px 0 48px;
+}
+
+.specialties-bento {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.specialty-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  min-height: 250px;
+  border: 1px solid rgba(23, 59, 52, 0.06);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.specialty-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-soft);
+}
+
+.specialty-forest {
+  background-color: var(--forest);
+  color: var(--white);
+  border-color: transparent;
+}
+
+.specialty-white {
+  background-color: var(--white);
+  color: var(--text-primary);
+}
+
+.specialty-terracotta {
+  background-color: var(--terracotta-soft);
+  color: var(--text-primary);
+  border-color: rgba(200, 109, 81, 0.22);
+}
+
+.specialty-mint {
+  background-color: var(--mint);
+  color: var(--text-primary);
+  border-color: rgba(23, 59, 52, 0.08);
+}
+
+.specialty-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.icon-chip {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-chip svg {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-chip-forest {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #F4E6DF;
+}
+
+.icon-chip-mint {
+  background-color: var(--mint);
+  color: var(--forest);
+}
+
+.icon-chip-terracotta {
+  background-color: rgba(200, 109, 81, 0.16);
+  color: var(--terracotta-hover);
+}
+
+.icon-chip-white {
+  background-color: var(--white);
+  color: var(--forest);
+}
+
+.specialty-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.specialty-body h3 {
+  font-size: 1.32rem;
+  line-height: 1.2;
+}
+
+.specialty-body p {
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.specialty-forest .specialty-body p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--forest);
+  transition: gap var(--transition), color var(--transition);
+}
+
+.card-link:hover {
+  gap: 10px;
+  color: var(--terracotta);
+}
+
+.card-link-light {
+  color: #F9D9CE;
+}
+
+.card-link-light:hover {
+  color: var(--white);
+}
+
+.card-link-terracotta {
+  color: #A64D33;
+}
+
+.card-link-terracotta:hover {
+  color: var(--forest);
+}
+
+/* ==========================================================================
+   Nuestro Enfoque (3 pasos horizontales)
+   ========================================================================== */
+.approach-section {
+  padding: 20px 0 48px;
+}
+
+.approach-shell {
+  background-color: var(--forest);
+  color: var(--white);
+  border-radius: var(--radius-shell);
+  padding: 36px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  box-shadow: var(--shadow-soft);
+}
+
+.approach-header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 640px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.step-card {
+  background-color: var(--forest-soft);
+  border: 1px solid var(--forest-border);
+  border-radius: var(--radius-card);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--terracotta);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.step-arrow {
+  display: none;
+  font-size: 1.35rem;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.step-card h3 {
+  font-size: 1.24rem;
+  color: var(--white);
+}
+
+.step-card p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.approach-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--forest-border);
+}
+
+.approach-cta p {
+  font-size: 1.02rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* ==========================================================================
+   Ubicación y Contacto (Bento 2 columnas)
+   ========================================================================== */
+.location-section {
+  padding: 16px 0 64px;
+}
+
+.location-bento {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.location-card {
+  background-color: var(--white);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  border: 1px solid rgba(23, 59, 52, 0.06);
+  box-shadow: var(--shadow-soft);
+}
+
+.location-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.contact-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background-color: var(--mint);
+  color: var(--forest);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.contact-value {
+  font-size: 0.96rem;
+  color: var(--text-primary);
+}
+
+.contact-hours-wrap {
+  width: 100%;
+}
+
+.hours-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hours-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  transition: background-color var(--transition);
+}
+
+.hours-list li strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.hours-list li.is-today {
+  background-color: var(--bg-page);
+  color: var(--forest);
+  font-weight: 500;
+}
+
+.hours-list li.is-today strong {
+  color: var(--forest);
+}
+
+.contact-phone {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--forest);
+  transition: color var(--transition);
+}
+
+.contact-phone:hover {
+  color: var(--terracotta);
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.location-actions .btn {
+  width: 100%;
+}
+
+.map-card {
+  min-height: 320px;
+  background-color: var(--mint);
+  border: 1px solid rgba(23, 59, 52, 0.06);
+  box-shadow: var(--shadow-soft);
+}
+
+.map-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border: 0;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  background-color: var(--forest);
+  color: var(--white);
+  padding: 56px 0 32px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--forest-border);
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 340px;
+}
+
+.footer-brand img {
+  width: 186px;
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-brand p {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.footer-col h4 {
+  font-size: 0.98rem;
+  color: var(--white);
+  margin-bottom: 14px;
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-col a {
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.78);
+  transition: color var(--transition);
+}
+
+.footer-col a:hover {
+  color: #F4CFC2;
+}
+
+.footer-address {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 24px;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+/* ==========================================================================
+   Floating WhatsApp Button
+   ========================================================================== */
+.whatsapp-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  background-color: var(--forest);
+  color: var(--white);
+  border: 2px solid var(--terracotta);
+  box-shadow: 0 12px 28px rgba(16, 36, 32, 0.28);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.whatsapp-float svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.whatsapp-float-label {
+  display: none;
+}
+
+.whatsapp-float:hover {
+  background-color: var(--terracotta);
+  border-color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(176, 90, 63, 0.34);
+}
+
+/* ==========================================================================
+   Subtle Scroll Reveal (safe fallback: visible if JS absent)
+   ========================================================================== */
+.js-ready .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1), transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.js-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Mobile-First)
+   ========================================================================== */
+@media (min-width: 640px) {
+  .hero-actions .btn,
+  .location-actions .btn {
+    width: auto;
+  }
+
+  .specialties-bento {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .bento-hero-main {
+    padding: 40px 36px;
+  }
+
+  .location-card {
+    padding: 36px;
+  }
+
+  .whatsapp-float {
+    width: auto;
+    height: 50px;
+    padding: 0 18px;
+    right: 24px;
+    bottom: 24px;
+  }
+
+  .whatsapp-float svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .whatsapp-float-label {
+    display: inline;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1.2fr;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 860px) {
+  .brand img {
+    height: 48px;
+  }
+
+  .nav-links {
+    display: flex;
+  }
+
+  .btn-nav {
+    display: inline-flex;
+  }
+
+  .nav-toggle,
+  .mobile-menu {
+    display: none !important;
+  }
+
+  .approach-shell {
+    padding: 52px 44px;
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .step-arrow {
+    display: inline;
+  }
+
+  .approach-cta {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    padding: 28px 0 56px;
+  }
+
+  .hero-bento {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-rows: minmax(300px, 1.35fr) auto;
+    gap: 20px;
+  }
+
+  .bento-hero-main {
+    grid-row: span 2;
+    padding: 48px 46px;
+  }
+
+  .bento-hero-photo {
+    aspect-ratio: auto;
+    min-height: 310px;
+  }
+
+  .bento-hero-info {
+    padding: 28px 30px;
+  }
+
+  .specialties-section {
+    padding: 48px 0 64px;
+  }
+
+  .specialties-bento {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .specialty-span-7 {
+    grid-column: span 7;
+  }
+
+  .specialty-span-5 {
+    grid-column: span 5;
+  }
+
+  .specialty-span-6 {
+    grid-column: span 6;
+  }
+
+  .specialty-card {
+    padding: 34px;
+    min-height: 272px;
+  }
+
+  .approach-section {
+    padding: 24px 0 64px;
+  }
+
+  .location-section {
+    padding: 24px 0 80px;
+  }
+
+  .location-bento {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .map-card,
+  .map-card iframe {
+    min-height: 460px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js-ready .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
